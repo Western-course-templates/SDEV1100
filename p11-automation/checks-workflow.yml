@@ -1,0 +1,38 @@
+# GitHub Actions workflow for Project 11.
+# 1. Copy this file to .github/workflows/p11-checks.yml at the TOP level of your repository
+#    (the .github folder sits next to ruff.toml, not inside p11-automation).
+# 2. Replace every TODO. Each one is explained in the project instructions.
+name: p11 checks
+
+on:
+  push:
+    paths: ["p11-automation/**", ".github/workflows/p11-checks.yml"]
+  pull_request:
+    paths: ["p11-automation/**", ".github/workflows/p11-checks.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p11-automation
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "TODO"
+
+      - name: Install dependencies
+        run: TODO
+
+      - name: Lint with Ruff
+        run: TODO
+
+      - name: Run the tests
+        run: TODO

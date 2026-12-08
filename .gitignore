@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Data files the apps create while you test them
+club_data.json
+library_data.json
+*_data.json
+
+# Editors and operating systems
+.vscode/settings.json
+.DS_Store
+Thumbs.db
